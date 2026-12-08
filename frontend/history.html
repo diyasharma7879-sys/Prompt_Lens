@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Prompt History | PromptLens</title><link rel="icon" type="image/svg+xml" href="assets/promptlens-symbol.svg"><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="index.html" aria-label="PromptLens home"><img class="brand-icon" src="assets/promptlens-symbol.svg" alt="" aria-hidden="true" width="44" height="44"><span class="brand-lockup"><strong class="brand-wordmark">Prompt<span>Lens</span></strong><span>Think Better. Prompt Smarter.</span></span></a>
+    <nav aria-label="Main navigation"></nav>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="top-actions"><button class="btn btn-secondary mobile-menu" data-mobile-menu aria-expanded="false" aria-label="Open navigation">☰</button><h1 class="page-title">Prompt History</h1></div>
+      <div class="status-pill"><span class="status-dot" data-db-indicator></span><span data-db-status>Checking connection</span></div>
+    </header>
+    <div class="content">
+      <div class="section-heading" style="text-align:left;margin:0 0 22px"><span class="eyebrow">Your saved work</span><p class="muted">Find, revisit, and manage prompts saved to your MongoDB history.</p></div>
+      <section class="card">
+        <div class="card-header"><strong>Saved prompts</strong><button class="btn btn-danger btn-small" id="deleteAllBtn">Delete all history</button></div>
+        <div class="card-body">
+          <div class="toolbar">
+            <input id="searchInput" type="search" placeholder="Search original prompts…" aria-label="Search prompt history">
+            <select id="categoryFilter" aria-label="Filter by prompt category"><option value="">All categories</option><option>General</option><option>Coding</option><option>Education</option><option>Business</option><option>Research</option><option>Writing</option><option>Data Analysis</option></select>
+          </div>
+          <div class="table-wrap" id="historyTable"><div class="loading visible"><span class="spinner"></span>Loading your saved prompts…</div></div>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+<div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+  <div class="modal card"><div class="card-header"><strong id="detailTitle">Prompt details</strong><button class="btn btn-secondary btn-small" id="closeModal">Close</button></div><div class="card-body" id="detailContent"></div></div>
+</div>
+<div class="toast" role="status" aria-live="polite"></div><script src="js/app.js"></script><script src="js/history.js"></script>
+</body>
+</html>

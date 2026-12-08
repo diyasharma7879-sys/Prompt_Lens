@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PromptLens helps you analyze, improve, and organize AI prompts with clear, practical feedback.">
+  <title>PromptLens — Think Better. Prompt Smarter.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/promptlens-symbol.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="landing">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="PromptLens home">
+      <img class="brand-icon" src="assets/promptlens-symbol.svg" alt="" aria-hidden="true" width="44" height="44">
+      <span class="brand-lockup"><strong class="brand-wordmark">Prompt<span>Lens</span></strong><span>Think Better. Prompt Smarter.</span></span>
+    </a>
+    <button class="btn btn-secondary mobile-menu" type="button" data-mobile-menu aria-expanded="false" aria-label="Open navigation">☰</button>
+    <nav aria-label="Main navigation"></nav>
+    <span class="status-pill"><span class="status-dot" data-db-indicator></span><span data-db-status>Checking connection</span></span>
+  </header>
+
+  <main>
+    <div class="landing-wrap">
+      <section class="hero" aria-labelledby="hero-title">
+        <div>
+          <span class="eyebrow">A clearer way to prompt</span>
+          <h1 id="hero-title">Turn Ordinary Prompts Into <span>Extraordinary Results.</span></h1>
+          <p class="hero-copy">Get thoughtful, practical feedback on your AI prompts. See what’s working, strengthen what’s missing, and make every instruction count.</p>
+          <div class="hero-input-card">
+            <label class="sr-only" for="landingPrompt">Your prompt</label>
+            <textarea id="landingPrompt" maxlength="20000" placeholder="What would you like your AI to help with?"></textarea>
+            <div class="hero-input-footer">
+              <span class="hero-hint">Start with a prompt, or explore a template</span>
+              <div class="hero-actions">
+                <button class="btn btn-secondary" type="button" data-landing-action="improve">Improve my prompt</button>
+                <button class="btn" type="button" data-landing-action="analyze">Analyze my prompt <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Illustrative prompt score preview">
+          <div class="hero-orbit" aria-hidden="true"></div>
+          <article class="sample-score-card">
+            <div class="sample-card-head"><strong>Prompt clarity</strong><span class="tag">Example</span></div>
+            <div class="sample-score">
+              <div class="sample-score-ring"><span>82</span></div>
+              <div><strong>Good foundation</strong><div class="muted" style="font-size:12px">A little structure goes a long way.</div></div>
+            </div>
+            <div class="sample-metric">Task clarity <span><i style="--value:88%"></i></span></div>
+            <div class="sample-metric">Context <span><i style="--value:72%"></i></span></div>
+            <div class="sample-metric">Output format <span><i style="--value:58%"></i></span></div>
+            <p class="sample-note">Illustrative preview — your results come from live analysis.</p>
+          </article>
+          <article class="sample-score-card secondary">
+            <div class="sample-card-head"><strong>Prompt improved</strong><span class="tag">Ready</span></div>
+            <div class="sample-metric">Clear role <span><i style="--value:95%"></i></span></div>
+            <div class="sample-metric">Useful constraints <span><i style="--value:80%"></i></span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="features-title">
+        <div class="section-heading">
+          <span class="eyebrow">Made for better outcomes</span>
+          <h2 id="features-title">A little more clarity changes everything.</h2>
+          <p>PromptLens gives your ideas a stronger starting point, without getting in the way of your workflow.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card"><div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16 16 5 5M8 11h5M10.5 8.5v5"/></svg></div><h3>Understand your prompt</h3><p>See how role, context, task clarity, format, and constraints shape the quality of your instructions.</p></article>
+          <article class="feature-card"><div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1z"/></svg></div><h3>Improve with intention</h3><p>Turn a rough idea into a structured prompt with a clearer goal, useful detail, and a defined output.</p></article>
+          <article class="feature-card"><div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h3>Build a prompt library</h3><p>Save your work, revisit previous prompts, and start faster with practical templates.</p></article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="steps-title">
+        <div class="section-heading">
+          <span class="eyebrow">Simple by design</span>
+          <h2 id="steps-title">From first draft to a better prompt.</h2>
+          <p>A focused three-step workflow helps you move from idea to instruction.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card"><div class="step-number">01</div><h3>Bring your idea</h3><p>Paste a prompt you already use or describe the result you want from an AI assistant.</p></article>
+          <article class="step-card"><div class="step-number">02</div><h3>Get useful feedback</h3><p>Review a transparent quality score, strengths, gaps, and suggestions for your next revision.</p></article>
+          <article class="step-card"><div class="step-number">03</div><h3>Refine and save</h3><p>Generate a structured improvement, compare both versions, and keep it in your history.</p></article>
+        </div>
+      </section>
+
+      <section class="section" aria-label="Live workspace statistics">
+        <div class="section-heading">
+          <span class="eyebrow">Your PromptLens workspace</span>
+          <h2>Progress, grounded in your work.</h2>
+          <p>Workspace figures below are retrieved from the PromptLens API.</p>
+        </div>
+        <div class="stats-band" id="landingStats" aria-live="polite">
+          <div class="loading visible"><span class="spinner"></span>Loading your workspace statistics…</div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="landing-footer">
+    <div class="landing-wrap">
+      <div class="footer-row">
+        <a class="brand" href="index.html" aria-label="PromptLens home"><img class="brand-icon" src="assets/promptlens-symbol.svg" alt="" aria-hidden="true" width="44" height="44"><span class="brand-lockup"><strong class="brand-wordmark">Prompt<span>Lens</span></strong><span>Think Better. Prompt Smarter.</span></span></a>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="analyzer.html">Analyzer</a><a href="improver.html">Improve</a><a href="templates.html">Templates</a><a href="history.html">History</a><a href="dashboard.html">Dashboard</a><a href="about.html">About</a>
+        </nav>
+      </div>
+      <div class="footer-copy">PromptLens provides heuristic prompt guidance. Scores are not a measure of AI model performance.</div>
+    </div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+  <script src="js/force-field.js"></script>
+</body>
+</html>

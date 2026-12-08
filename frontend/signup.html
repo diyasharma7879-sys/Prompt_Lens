@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create your PromptLens account and start building better prompts.">
+  <title>Create account | PromptLens</title>
+  <link rel="icon" type="image/svg+xml" href="assets/promptlens-symbol.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <header class="site-header auth-header">
+    <a class="brand" href="index.html" aria-label="PromptLens home">
+      <img class="brand-icon" src="assets/promptlens-symbol.svg" alt="" aria-hidden="true" width="44" height="44">
+      <span class="brand-lockup"><strong class="brand-wordmark">Prompt<span>Lens</span></strong><span>Think Better. Prompt Smarter.</span></span>
+    </a>
+    <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a></nav>
+  </header>
+  <main class="auth-main">
+    <section class="auth-card" aria-labelledby="signupTitle">
+      <span class="eyebrow">Your prompt workspace</span>
+      <h1 id="signupTitle">Create your account</h1>
+      <p>Save your prompts, learn from each draft, and pick up where you left off.</p>
+      <form class="auth-form" id="signupForm">
+        <div class="field">
+          <label for="signupName">Full name</label>
+          <input id="signupName" name="full_name" type="text" autocomplete="name" minlength="2" maxlength="80" required>
+        </div>
+        <div class="field">
+          <label for="signupEmail">Email address</label>
+          <input id="signupEmail" name="email" type="email" autocomplete="email" maxlength="254" required>
+        </div>
+        <div class="field">
+          <label for="signupPassword">Password</label>
+          <div class="password-input-wrap">
+            <input id="signupPassword" name="password" type="password" autocomplete="new-password" minlength="8" maxlength="128" required aria-describedby="passwordStrengthLabel">
+            <button class="password-visibility" type="button" data-password-toggle="signupPassword" aria-label="Show password">Show</button>
+          </div>
+          <div class="password-strength" aria-live="polite">
+            <div class="password-strength-track"><span id="passwordStrengthBar"></span></div>
+            <span class="password-strength-label" id="passwordStrengthLabel">Password must be at least 8 characters long.</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="signupConfirmPassword">Confirm password</label>
+          <div class="password-input-wrap">
+            <input id="signupConfirmPassword" name="confirm_password" type="password" autocomplete="new-password" minlength="8" maxlength="128" required>
+            <button class="password-visibility" type="button" data-password-toggle="signupConfirmPassword" aria-label="Show password">Show</button>
+          </div>
+        </div>
+        <label class="terms-row"><input id="termsAccepted" name="terms_accepted" type="checkbox" required><span>I agree to the <a href="about.html#account-data">account terms and data practices</a>.</span></label>
+        <p class="auth-message" id="signupMessage" role="status" aria-live="polite"></p>
+        <button class="btn auth-submit" type="submit">Create account <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="auth-switch">Already have an account? <a href="login.html">Sign in</a></p>
+    </section>
+  </main>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>About PromptLens</title><link rel="icon" type="image/svg+xml" href="assets/promptlens-symbol.svg"><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="index.html" aria-label="PromptLens home"><img class="brand-icon" src="assets/promptlens-symbol.svg" alt="" aria-hidden="true" width="44" height="44"><span class="brand-lockup"><strong class="brand-wordmark">Prompt<span>Lens</span></strong><span>Think Better. Prompt Smarter.</span></span></a>
+    <nav aria-label="Main navigation"></nav>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="top-actions"><button class="btn btn-secondary mobile-menu" data-mobile-menu aria-expanded="false" aria-label="Open navigation">☰</button><h1 class="page-title">About PromptLens</h1></div>
+      <div class="status-pill"><span class="status-dot" data-db-indicator></span><span data-db-status>Checking connection</span></div>
+    </header>
+    <div class="content">
+      <section class="hero" style="grid-template-columns:1fr;min-height:0;margin:0;padding:clamp(28px,5vw,58px)">
+        <div><span class="eyebrow">A more thoughtful way to prompt</span><h1 style="font-size:clamp(36px,5vw,58px)">Good ideas deserve <span>clear instructions.</span></h1><p class="hero-copy">PromptLens is a practical prompt analysis and improvement workspace. It helps people understand what makes an instruction useful, refine the language, and organize prompts for future work.</p></div>
+      </section>
+
+      <section class="section" aria-labelledby="about-why">
+        <div class="section-heading"><span class="eyebrow">Why PromptLens</span><h2 id="about-why">Less guessing. More useful conversations.</h2><p>Prompting is a skill, and small details can change the quality of an answer. PromptLens makes those details easier to see.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card"><div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16 16 5 5M8 11h5M10.5 8.5v5"/></svg></div><h3>Understand the building blocks</h3><p>Review role, context, task clarity, specificity, output format, constraints, and actionability in one place.</p></article>
+          <article class="feature-card"><div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1z"/></svg></div><h3>Improve without losing intent</h3><p>Keep your original idea and shape it into an instruction that is easier to follow and evaluate.</p></article>
+          <article class="feature-card"><div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h3>Keep your work organized</h3><p>Save prompt versions, search your history, and reuse templates for common tasks.</p></article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="about-workflow">
+        <div class="section-heading"><span class="eyebrow">How it works</span><h2 id="about-workflow">A simple loop for better prompts.</h2></div>
+        <div class="steps-grid">
+          <article class="step-card"><div class="step-number">01</div><h3>Analyze</h3><p>Submit a prompt and receive a transparent heuristic score with criterion-level feedback.</p></article>
+          <article class="step-card"><div class="step-number">02</div><h3>Improve</h3><p>Choose a category and writing style to generate a clearer, more structured prompt.</p></article>
+          <article class="step-card"><div class="step-number">03</div><h3>Save and reuse</h3><p>Store useful prompts in MongoDB history and build on templates from the library.</p></article>
+        </div>
+      </section>
+
+      <section class="grid-2">
+        <article class="card"><div class="card-header"><strong>Technology</strong></div><div class="card-body"><p class="muted">PromptLens is built with a small, approachable stack: FastAPI and Pydantic for the API, PyMongo and MongoDB for persistent records, and semantic HTML, CSS, and vanilla JavaScript for the interface.</p></div></article>
+        <article class="card"><div class="card-header"><strong>Project purpose</strong></div><div class="card-body"><p class="muted">The project demonstrates full-stack development and practical MongoDB workflows while helping students and teams learn to write clearer instructions for AI tools.</p><p class="muted">Scores are rule-based heuristics. They are useful feedback—not an objective measure of model performance.</p></div></article>
+      </section>
+      <section class="card" id="account-data" style="margin-top:20px">
+        <div class="card-header"><strong>Account terms and data practices</strong></div>
+        <div class="card-body">
+          <p class="muted">Use an email address you control and keep your sign-in details private. Passwords are stored as Argon2id hashes, and session cookies are HttpOnly. Password recovery requires the server's configured email service.</p>
+          <p class="muted">Prompt history created after signing in is associated with that account. Existing records created before accounts were added remain in MongoDB but are not shown to new accounts. The template library is shared.</p>
+          <p class="muted">Do not submit passwords, API keys, or other sensitive credentials as prompt content. PromptLens is a project workspace and does not provide legal, security, or confidentiality guarantees.</p>
+        </div>
+      </section>
+      <div class="quick-actions" style="margin-top:24px"><a class="btn" href="analyzer.html">Try the analyzer <span aria-hidden="true">→</span></a><a class="btn btn-secondary" href="templates.html">Explore templates</a></div>
+    </div>
+  </main>
+</div>
+<footer class="landing-footer"><div class="landing-wrap"><div class="footer-row"><a class="brand" href="index.html" aria-label="PromptLens home"><img class="brand-icon" src="assets/promptlens-symbol.svg" alt="" aria-hidden="true" width="44" height="44"><span class="brand-lockup"><strong class="brand-wordmark">Prompt<span>Lens</span></strong><span>Think Better. Prompt Smarter.</span></span></a><nav class="footer-links" aria-label="Footer navigation"><a href="analyzer.html">Analyzer</a><a href="improver.html">Improve</a><a href="templates.html">Templates</a><a href="history.html">History</a><a href="dashboard.html">Dashboard</a></nav></div><div class="footer-copy">Thoughtful prompts are a great place to start.</div></div></footer>
+<div class="toast" role="status" aria-live="polite"></div><script src="js/app.js"></script>
+</body>
+</html>

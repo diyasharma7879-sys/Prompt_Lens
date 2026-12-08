@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sign in to your PromptLens prompt workspace.">
+  <title>Sign in | PromptLens</title>
+  <link rel="icon" type="image/svg+xml" href="assets/promptlens-symbol.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <header class="site-header auth-header">
+    <a class="brand" href="index.html" aria-label="PromptLens home">
+      <img class="brand-icon" src="assets/promptlens-symbol.svg" alt="" aria-hidden="true" width="44" height="44">
+      <span class="brand-lockup"><strong class="brand-wordmark">Prompt<span>Lens</span></strong><span>Think Better. Prompt Smarter.</span></span>
+    </a>
+    <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a></nav>
+  </header>
+  <main class="auth-main">
+    <section class="auth-card" aria-labelledby="loginTitle">
+      <span class="eyebrow">Welcome back</span>
+      <h1 id="loginTitle">Sign in to PromptLens</h1>
+      <p>Your prompt workspace is ready when you are.</p>
+      <form class="auth-form" id="loginForm">
+        <div class="field">
+          <label for="loginEmail">Email address</label>
+          <input id="loginEmail" name="email" type="email" autocomplete="email" maxlength="254" required>
+        </div>
+        <div class="field">
+          <label for="loginPassword">Password</label>
+          <div class="password-input-wrap">
+            <input id="loginPassword" name="password" type="password" autocomplete="current-password" maxlength="128" required>
+            <button class="password-visibility" type="button" data-password-toggle="loginPassword" aria-label="Show password">Show</button>
+          </div>
+        </div>
+        <div class="auth-form-foot">
+          <label class="remember-row"><input type="checkbox" name="remember_me"><span>Remember me</span></label>
+          <a href="forgot-password.html">Forgot password?</a>
+        </div>
+        <p class="auth-message" id="loginMessage" role="status" aria-live="polite"></p>
+        <button class="btn auth-submit" type="submit">Sign in <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="auth-switch">New to PromptLens? <a href="signup.html">Create an account</a></p>
+    </section>
+  </main>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

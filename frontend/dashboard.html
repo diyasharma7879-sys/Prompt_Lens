@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard | PromptLens</title><link rel="icon" type="image/svg+xml" href="assets/promptlens-symbol.svg"><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="index.html" aria-label="PromptLens home"><img class="brand-icon" src="assets/promptlens-symbol.svg" alt="" aria-hidden="true" width="44" height="44"><span class="brand-lockup"><strong class="brand-wordmark">Prompt<span>Lens</span></strong><span>Think Better. Prompt Smarter.</span></span></a>
+    <nav aria-label="Main navigation"></nav>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="top-actions"><button class="btn btn-secondary mobile-menu" type="button" data-mobile-menu aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation">☰</button><h1 class="page-title">Your prompt workspace</h1></div>
+      <div class="status-pill"><span class="status-dot" data-db-indicator></span><span data-db-status>Checking connection</span></div>
+    </header>
+    <div class="content">
+      <div class="section-heading" style="text-align:left;margin:0 0 25px"><span class="eyebrow">Live workspace insights</span><p class="muted">A clear view of your prompt activity, quality, and improvements.</p></div>
+      <div class="stats-grid" id="stats"><div class="loading visible"><span class="spinner"></span>Loading dashboard data…</div></div>
+      <div class="grid-2">
+        <section class="card"><div class="card-header"><strong>Recent prompt activity</strong><a class="btn btn-secondary btn-small" href="history.html">View history</a></div><div class="card-body" id="recent"><div class="loading visible"><span class="spinner"></span>Loading activity…</div></div></section>
+        <section class="card"><div class="card-header"><strong>Prompt quality distribution</strong></div><div class="card-body" id="distribution"><div class="loading visible"><span class="spinner"></span>Loading scores…</div></div></section>
+      </div>
+      <section class="card" style="margin-top:20px"><div class="card-header"><strong>Keep the momentum</strong></div><div class="card-body quick-actions"><a class="btn" href="analyzer.html">Analyze a prompt <span aria-hidden="true">→</span></a><a class="btn btn-secondary" href="improver.html">Improve a prompt</a><a class="btn btn-secondary" href="templates.html">Explore templates</a></div></section>
+    </div>
+  </main>
+</div>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="js/app.js"></script><script src="js/dashboard.js"></script>
+</body>
+</html>

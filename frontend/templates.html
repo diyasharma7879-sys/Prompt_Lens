@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Prompt Templates | PromptLens</title><link rel="icon" type="image/svg+xml" href="assets/promptlens-symbol.svg"><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="index.html" aria-label="PromptLens home"><img class="brand-icon" src="assets/promptlens-symbol.svg" alt="" aria-hidden="true" width="44" height="44"><span class="brand-lockup"><strong class="brand-wordmark">Prompt<span>Lens</span></strong><span>Think Better. Prompt Smarter.</span></span></a>
+    <nav aria-label="Main navigation"></nav>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="top-actions"><button class="btn btn-secondary mobile-menu" data-mobile-menu aria-expanded="false" aria-label="Open navigation">☰</button><h1 class="page-title">Prompt Templates</h1></div>
+      <div class="status-pill"><span class="status-dot" data-db-indicator></span><span data-db-status>Checking connection</span></div>
+    </header>
+    <div class="content">
+      <div class="section-heading" style="text-align:left;margin:0 0 22px"><span class="eyebrow">Start with a strong foundation</span><p class="muted">Explore useful starting points, then tailor a template to your goals.</p></div>
+      <div class="toolbar">
+        <input id="templateSearch" type="search" placeholder="Search templates…" aria-label="Search templates">
+        <select id="templateFilter" aria-label="Filter templates by category"><option value="">All categories</option></select>
+        <select id="templateLanguageFilter" aria-label="Filter templates by language">
+          <option value="">All languages</option>
+          <option value="English">English</option>
+          <option value="Hindi">हिंदी</option>
+          <option value="Hinglish">Hinglish</option>
+        </select>
+        <button class="btn template-add-button" id="addTemplateButton" type="button">Add New Template</button>
+      </div>
+      <div class="template-grid" id="templates"><div class="loading visible"><span class="spinner"></span>Loading templates…</div></div>
+    </div>
+  </main>
+</div>
+<div class="modal-backdrop" id="addTemplateModal" role="dialog" aria-modal="true" aria-labelledby="addTemplateTitle">
+  <form class="modal card template-form" id="templateForm">
+    <div class="card-header">
+      <strong id="addTemplateTitle">Add a new template</strong>
+    </div>
+    <div class="card-body">
+      <div class="field">
+        <label for="templateTitle">Template title</label>
+        <input id="templateTitle" name="title" type="text" minlength="3" maxlength="120" required>
+      </div>
+      <div class="grid-2 template-form-row">
+        <div class="field">
+          <label for="templateCategory">Category</label>
+          <input id="templateCategory" name="category" type="text" list="templateCategoryOptions" minlength="2" maxlength="60" required>
+          <datalist id="templateCategoryOptions"></datalist>
+        </div>
+        <div class="field">
+          <label for="templateLanguage">Language</label>
+          <select id="templateLanguage" name="language" required>
+            <option value="English">English</option>
+            <option value="Hindi">हिंदी</option>
+            <option value="Hinglish">Hinglish</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="templateDescription">Short description</label>
+        <input id="templateDescription" name="description" type="text" minlength="3" maxlength="240" required>
+      </div>
+      <div class="field">
+        <label for="templatePrompt">Full prompt content</label>
+        <textarea id="templatePrompt" name="prompt_text" maxlength="20000" required></textarea>
+      </div>
+      <p class="template-form-error" id="templateFormError" role="alert" hidden></p>
+      <div class="actions">
+        <button class="btn" id="saveTemplate" type="submit">Save Template</button>
+        <button class="btn btn-secondary" id="cancelTemplate" type="button">Cancel</button>
+      </div>
+    </div>
+  </form>
+</div>
+<div class="modal-backdrop" id="templateModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal card"><div class="card-header"><strong id="modalTitle">Template</strong><button class="btn btn-secondary btn-small" id="closeTemplate">Close</button></div><div class="card-body"><pre id="modalPrompt"></pre><div class="actions"><button class="btn" id="modalCopy">Copy</button><button class="btn btn-secondary" id="modalAnalyze">Open in Analyzer</button><button class="btn btn-secondary" id="modalImprove">Open in Improver</button></div></div></div>
+</div>
+<div class="toast" role="status" aria-live="polite"></div><script src="js/app.js"></script><script src="js/templates.js"></script>
+</body>
+</html>

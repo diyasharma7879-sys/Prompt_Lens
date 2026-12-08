@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Prompt Analyzer | PromptLens</title><link rel="icon" type="image/svg+xml" href="assets/promptlens-symbol.svg"><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="index.html" aria-label="PromptLens home"><img class="brand-icon" src="assets/promptlens-symbol.svg" alt="" aria-hidden="true" width="44" height="44"><span class="brand-lockup"><strong class="brand-wordmark">Prompt<span>Lens</span></strong><span>Think Better. Prompt Smarter.</span></span></a>
+    <nav aria-label="Main navigation"></nav>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="top-actions"><button class="btn btn-secondary mobile-menu" data-mobile-menu aria-expanded="false" aria-label="Open navigation">☰</button><h1 class="page-title">Prompt Analyzer</h1></div>
+      <div class="status-pill"><span class="status-dot" data-db-indicator></span><span data-db-status>Checking connection</span></div>
+    </header>
+    <div class="content">
+      <div class="section-heading" style="text-align:left;margin:0 0 24px">
+        <span class="eyebrow">Prompt health check</span>
+        <p class="muted">A clear, practical heuristic score—not a prediction of model performance.</p>
+      </div>
+      <div class="grid-2">
+        <section class="card">
+          <div class="card-header"><strong>What would you like to improve?</strong><span class="tag">7 quality criteria</span></div>
+          <div class="card-body">
+            <div class="field"><label for="promptInput">Your prompt</label><textarea id="promptInput" maxlength="20000" placeholder="Paste or write the prompt you want to evaluate…"></textarea></div>
+            <div class="actions"><button class="btn" id="analyzeBtn">Analyze prompt <span aria-hidden="true">→</span></button><button class="btn btn-secondary" id="clearBtn">Clear</button></div>
+            <div class="loading" id="loading" style="margin-top:14px"><span class="spinner"></span>Reviewing your prompt…</div>
+          </div>
+        </section>
+        <section class="card" id="scoreCard">
+          <div class="card-header"><strong>Your prompt score</strong><span class="tag">Heuristic</span></div>
+          <div class="card-body" id="scoreResult"><div class="empty">Your score and quality label will appear here after analysis.</div></div>
+        </section>
+      </div>
+      <div class="grid-2" style="margin-top:20px">
+        <section class="card"><div class="card-header"><strong>Criteria breakdown</strong></div><div class="card-body" id="criteria"><div class="empty">Run an analysis to see criterion scores.</div></div></section>
+        <section class="card"><div class="card-header"><strong>What’s working and what’s missing</strong></div><div class="card-body" id="insights"><div class="empty">Strengths and opportunities will appear here.</div></div></section>
+      </div>
+      <section class="card" style="margin-top:20px">
+        <div class="card-header"><strong>Suggestions for your next draft</strong><button class="btn btn-secondary btn-small" id="copyResultsBtn" disabled>Copy results</button></div>
+        <div class="card-body" id="suggestions"><div class="empty">Suggestions will appear after analysis.</div></div>
+      </section>
+    </div>
+  </main>
+</div>
+<div class="toast" role="status" aria-live="polite"></div><script src="js/app.js"></script><script src="js/analyzer.js"></script>
+</body>
+</html>
